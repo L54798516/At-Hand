@@ -173,7 +173,7 @@ python scripts/9_leading_vs_trailing.py \
 
 ```
 @article{li2026athand,
-  author  = {Li, Xuelong and Liu, Zheng and Yang, Mingyu and Zeng, Xiangrong and Weng, Yu},
+  author  = {*********},
   title   = {At Hand: Candidate-Pile Referencing for Same-Source Retrieval of Dunhuang Manuscript Fragments},
   journal = {Expert Systems with Applications},
   year    = {2026}
